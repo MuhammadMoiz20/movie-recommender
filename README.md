@@ -1,18 +1,11 @@
 # Movie Recommendation Engine
 
-Simple collaborative filtering movie recommender.
+Movie recommender using collaborative filtering.
 
 ## Features
-- Load MovieLens dataset
-- Collaborative filtering recommendations
-- Similar movies finder
-- User-based recommendations
-
-## Tech Stack
-- Python 3.10
-- pandas
-- scikit-learn
-- Flask
+- Collaborative filtering
+- Similar movies
+- User recommendations
 
 ## Setup
 pip install -r requirements.txt
